@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>魚の新規登録</title>
+</head>
+<body>
+  <h2>魚の新規登録</h2>
+  <form action="/fish" method="POST">
+    <label for="name">魚名:</label>
+    <input type="text" name="name" id="name" required><br>
+    <label for="meat">赤身・白身:</label>
+    <input type="text" name="meat" id="meat" required><br>
+    <label for="order">目:</label>
+    <input type="text" name="order" id="order" required><br>
+    <label for="family">科:</label>
+    <input type="text" name="family" id="family" required><br>
+    <label for="season">旬の季節:</label>
+    <input type="text" name="season" id="season" required><br>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/fish">一覧に戻る</a>
+</body>
+</html>

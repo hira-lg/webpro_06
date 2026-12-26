@@ -1,0 +1,21 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>魚名</td><td><%= data.name %></td></tr>
+    <tr><td>赤身・白身</td><td><%= data.meat %></td></tr>
+    <tr><td>目</td><td><%= data.order %></td></tr>
+    <tr><td>科</td><td><%= data.family %></td></tr>
+    <tr><td>旬の季節</td><td><%= data.season %></td></tr>
+  </table>
+  <a href="/fish/edit/<%= id %>">編集</a>
+  <a href="/fish">一覧に戻る</a>
+</body>
+</html>

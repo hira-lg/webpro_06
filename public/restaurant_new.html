@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>レストランの新規登録</title>
+</head>
+<body>
+  <h2>レストランの新規登録</h2>
+  <form action="/restaurant" method="POST">
+    <label for="name">店名:</label>
+    <input type="text" name="name" id="name" required><br>
+    <label for="genre">ジャンル:</label>
+    <input type="text" name="genre" id="genre" required><br>
+    <label for="birthplace">発祥の地:</label>
+    <input type="text" name="birthplace" id="birthplace" required><br>
+    <label for="founded">創業年:</label>
+    <input type="number" name="founded" id="founded" required><br>
+    <label for="dish">代表的なメニュー:</label>
+    <input type="text" name="dish" id="dish" required><br>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/restaurant">一覧に戻る</a>
+</body>
+</html>

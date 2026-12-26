@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>野菜の新規登録</title>
+</head>
+<body>
+  <h2>野菜の新規登録</h2>
+  <form action="/vegetable" method="POST">
+    <label for="name">野菜名:</label>
+    <input type="text" name="name" id="name" required><br>
+    <label for="family">科（種類）:</label>
+    <input type="text" name="family" id="family" required><br>
+    <label for="season">旬の季節:</label>
+    <input type="text" name="season" id="season" required><br>
+    <label for="part">食べる部分:</label>
+    <input type="text" name="part" id="part" required><br>
+    <label for="origin">原産地:</label>
+    <input type="text" name="origin" id="origin" required><br>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/vegetable">一覧に戻る</a>
+</body>
+</html>

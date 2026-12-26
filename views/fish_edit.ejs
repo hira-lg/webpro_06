@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/fish/update/<%= id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>ID</td><td><%= data.id %></td></tr>
+      <tr><td>魚名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>赤身・白身</td><td><input type="text" name="meat" value="<%= data.meat %>"></td></tr>
+      <tr><td>目</td><td><input type="text" name="order" value="<%= data.order %>"></td></tr>
+      <tr><td>科</td><td><input type="text" name="family" value="<%= data.family %>"></td></tr>
+      <tr><td>旬の季節</td><td><input type="text" name="season" value="<%= data.season %>"></td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/fish">一覧に戻る</a>
+</body>
+</html>
