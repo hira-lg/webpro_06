@@ -146,7 +146,7 @@ let fishes = [
   { id:3, name:"シロザケ", meat:"白身", order:"サケ目", family:"サケ科", season:"秋" },
   { id:4, name:"マダイ", meat:"白身", order:"スズキ目", family:"タイ科", season:"春" },
   { id:5, name:"ブリ", meat:"赤身", order:"スズキ目", family:"アジ科", season:"冬" },
-  { id:6, name:"ニホンウナギ", meat:"白身", order:"ウナギ目", family:"ウナギ科", season:"夏" },
+  { id:6, name:"ニホンウナギ", meat:"白身", order:"ウナギ目", family:"ウナギ科", season:"秋" },
 ];
 
 app.get("/fish", (req, res) => {
